@@ -1,6 +1,7 @@
 # Homework 06: Algorithms: Concept, Properties and Representation
 
 **Course:** Informatics and the Fundamentals of Programming — Section 06
+
 **Environment:** Complete every task in a Google Colab notebook (nothing is installed locally).
 
 ---
